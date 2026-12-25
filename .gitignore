@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Hasta kayıtları kişisel veri içerir, yüklenmez
+patients.csv
